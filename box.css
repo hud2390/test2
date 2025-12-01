@@ -1,0 +1,13 @@
+div{
+    border: 10px solid black;
+    padding: 20px;
+    margin: 30px;
+}
+.box{
+    background-color: lightblue;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 5px;
+}

@@ -1,0 +1,13 @@
+div{
+    border: 10px solid black;
+    padding: 20px;
+    margin: 30px;
+}
+.outbox{
+    background-color: lightblue;
+}
+.inbox{
+    background-color: lightgreen;
+    text-align: center;
+    
+}
